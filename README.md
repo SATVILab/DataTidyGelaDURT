@@ -63,3 +63,7 @@ installed, the following R code will give the path to the CSV files:
 ## Project structure
 
 The data are processed using `Rmd` files inside `data-raw/`.
+
+## Development
+
+Open the repository in a devcontainer using `ghcr.io/miguelrodo/devcontainers-main:v1.18.0`. For historical analysis, restore the project lockfile separately.

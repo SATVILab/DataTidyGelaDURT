@@ -4,7 +4,7 @@
 #'
 #' @description Frequencies of major cell populations
 #'
-#' @format Dataframe with 720 rows and the following 5 columns:
+#' @format Dataframe with 720 rows and the following 4 columns:
 #' \describe{
 #'   \item{pid}{character. Participant ID.}
 #'   \item{bcg}{"bcg", "no bcg", "before" or "after".

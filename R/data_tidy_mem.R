@@ -5,9 +5,9 @@
 #' @description Frequency of memory phenotype relative
 #' to the parent population.
 #'
-#' @format Dataframe with 284 rows and the following 5 columns:
+#' @format Dataframe with 2400 rows and the following 6 columns:
 #' \describe{
-#'   \item{pid}{character. Participant ID.}
+#'   \item{pid}{For infants, a row label reused across BCG arms. Do not pair arms or link these labels to clinical records. For adults, participant ID.}
 #'   \item{age}{"infant" or "adult". Age category of participant.}
 #'   \item{grp}{character.
 #'   BCG status for infants ("no bcg" -> delayed BCG; "bcg" -> BCG at birth)

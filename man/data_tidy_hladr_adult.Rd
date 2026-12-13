@@ -5,7 +5,7 @@
 \alias{data_tidy_hladr_adult}
 \title{HLADR MFI by cell type for adults}
 \format{
-Dataframe with 315 rows and the following 4 columns:
+Dataframe with 500 rows and the following 4 columns:
 \describe{
   \item{pid}{character. Participant ID.}
   \item{days}{integer. Days since BCG revaccination.
@@ -23,6 +23,6 @@ data_tidy_hladr_adult
 }
 \description{
 HLADR mean fluorescent intensity (MFI) by cell type
-for infants.
+for adults.
 }
 \keyword{datasets}
