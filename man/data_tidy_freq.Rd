@@ -5,7 +5,7 @@
 \alias{data_tidy_freq}
 \title{Major cell population frequencies}
 \format{
-Dataframe with 720 rows and the following 5 columns:
+Dataframe with 720 rows and the following 4 columns:
 \describe{
   \item{pid}{character. Participant ID.}
   \item{bcg}{"bcg", "no bcg", "before" or "after".

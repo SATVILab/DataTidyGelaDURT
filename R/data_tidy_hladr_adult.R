@@ -3,9 +3,9 @@
 #' @title HLADR MFI by cell type for adults
 #'
 #' @description HLADR mean fluorescent intensity (MFI) by cell type
-#' for infants.
+#' for adults.
 #'
-#' @format Dataframe with 315 rows and the following 4 columns:
+#' @format Dataframe with 500 rows and the following 4 columns:
 #' \describe{
 #'   \item{pid}{character. Participant ID.}
 #'   \item{days}{integer. Days since BCG revaccination.

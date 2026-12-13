@@ -41,6 +41,11 @@ remotes::install_github("SATVILab/DataTidyGelaDURT@v1.0.0")
 
 ## Data sets
 
+**Infant memory data.** In `data_tidy_mem`, both BCG groups reuse the same
+25 row labels in `pid`. Do not pair infants across groups or use these labels
+to join clinical data. Individual linkage requires a verified participant map.
+Version 1.2.1 clarifies this limitation and leaves the measurements unchanged.
+
 The following datasets are available:
 
 |          Dataset          |
@@ -63,3 +68,7 @@ installed, the following R code will give the path to the CSV files:
 ## Project structure
 
 The data are processed using `Rmd` files inside `data-raw/`.
+
+## Development
+
+Open the repository in a devcontainer using `ghcr.io/miguelrodo/devcontainers-main:v1.18.0`. For historical analysis, restore the project lockfile separately.
