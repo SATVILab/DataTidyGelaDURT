@@ -28,3 +28,7 @@ stopifnot(nrow(m) == 2400L, sum(is.na(m$freq)) == 15L,
           !anyDuplicated(m[c("age", "grp", "pid", "pop", "pop_sub")]))
 freq <- c(data_tidy_freq$freq, data_tidy_freq_ifng$freq_ifng, m$freq)
 stopifnot(all(freq >= 0 & freq <= 100, na.rm = TRUE))
+
+labels <- unique(m[m$age == "infant", c("pid", "grp")])
+stopifnot(nrow(labels) == 50L, length(unique(labels$pid)) == 25L,
+          setequal(labels$grp, c("bcg", "no bcg")), all(table(labels) == 1L))
