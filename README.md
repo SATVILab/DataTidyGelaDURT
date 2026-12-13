@@ -69,6 +69,12 @@ installed, the following R code will give the path to the CSV files:
 
 The data are processed using `Rmd` files inside `data-raw/`.
 
+## Licence and acknowledgements
+
+We thank the University of Cape Town, Mark Hatherill and Thomas J. Scriba for their contributions.
+
+This package is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Separate access conditions apply to study source files.
+
 ## Development
 
 Open the repository in a devcontainer using `ghcr.io/miguelrodo/devcontainers-main:v1.18.0`. For historical analysis, restore the project lockfile separately.
