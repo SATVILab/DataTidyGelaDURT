@@ -2,8 +2,9 @@ Package: DataTidyGelaDURT
 Type: Package
 Title: Process and package data for Gela (2021) 
 Version: 1.2.0
-Author: Miguel J Rodo
-Maintainer: Miguel J Rodo <rdxmig002@myuct.ac.za>
+Authors@R: person("Miguel J.", "Rodo", email = "miguel.rodo@outlook.com", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-2036-4878"))
+Maintainer: Miguel J. Rodo <miguel.rodo@outlook.com>
 Description: Provide data in rda and csv formats
     that were used to obtain results in 
     Gela (2022) - Effects of BCG vaccination
